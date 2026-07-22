@@ -2,8 +2,8 @@ import React from "react";
 import "./style.css";
 import Logo from "../assets/logo.svg";
 import Logo2 from "../assets/logo-white.svg";
-import Logo3 from "../assets/logo2.svg";
-import Logo4 from "../assets/logo3.svg";
+import Logo3 from "../assets/Logo2.svg";
+import Logo4 from "../assets/Logo3.svg";
 import { IoIosLink } from "react-icons/io";
 import Footer from "./footer";
 
