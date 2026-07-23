@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { Outlet, Link } from "react-router-dom";
+import { Outlet, Link ,NavLink} from "react-router-dom";
 import Navigation from "./Navigation";
 import { BsMoonStars } from "react-icons/bs";
 import { IoSunnyOutline } from "react-icons/io5";
@@ -12,18 +12,18 @@ const Layout = ({dark,setDark}) => {
         <div className="nav-box">
           <h1 className="nav-text">M<span className="nav-gradient">.</span></h1>
           <div className="nav-item">
-            <Link to={"/"}>
-              <p>Bosh sahifa</p>
-            </Link>
-            <Link to={"/about"}>
-              <p>Men haqimda</p>
-            </Link>
-            <Link to={"/projects"}>
-              <p>Loyihalar</p>
-            </Link>
-            <Link to={"/blog"}>
-              <p>Tajriba</p>
-            </Link>
+            <NavLink to={"/"} className={({isActive}) => isActive ? "nav-p active" : "nav-p"}>
+              Bosh sahifa
+            </NavLink>
+            <NavLink to={"/about"} className={({isActive}) => isActive ? "nav-p active" : "nav-p"}>
+              Men haqimda
+            </NavLink>
+            <NavLink to={"/projects"} className={({isActive}) => isActive ? "nav-p active" : "nav-p"}>
+              Loyihalar
+            </NavLink>
+            <NavLink to={"/blog"} className={({isActive}) => isActive ? "nav-p active" : "nav-p"}>
+              Tajriba
+            </NavLink>
           </div>
           <div className="nav-box2">
          

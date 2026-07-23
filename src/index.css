@@ -1,1 +1,12 @@
 @import "tailwindcss";
+html{
+    scrollbar-gutter: stable;
+ 
+}
+body{
+    background-color: #FAFAFA;
+}
+body.dark{
+    background-color: black;
+}
+
