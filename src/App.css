@@ -281,6 +281,43 @@
     .dark .nav-gradient{
       color: #00BBA7;
     }
+    .nav-p{
+      position: relative;
+    }
+    .nav-p.active {
+      color: #00BBA7;
+      text-shadow: none; 
+    }
+    
+    .nav-p.active::after {
+      content: "";
+      position: absolute;
+      left: -25%;
+      bottom: -10px;
+    
+      width: 150%;
+      height: 1px;
+    
+      background: linear-gradient(
+        90deg,
+        transparent,
+        rgb(45,212,191),
+        transparent
+      );
+    }
+    
+    .nav-p.active::before {
+      content: "";
+      position: absolute;
+      left: 20%;
+      bottom: -10px;
+    
+      width: 60%;
+      height: 1px;
+    
+      background: rgb(45,212,191);
+      filter: blur(4px);
+    }
 
   
 }
@@ -429,6 +466,43 @@
     }
     .dark .nav-gradient{
       color: #00BBA7;
+    }
+    .nav-p{
+      position: relative;
+    }
+    .nav-p.active {
+      color: #00BBA7;
+      text-shadow: none; 
+    }
+    
+    .nav-p.active::after {
+      content: "";
+      position: absolute;
+      left: -25%;
+      bottom: -10px;
+    
+      width: 150%;
+      height: 1px;
+    
+      background: linear-gradient(
+        90deg,
+        transparent,
+        rgb(45,212,191),
+        transparent
+      );
+    }
+    
+    .nav-p.active::before {
+      content: "";
+      position: absolute;
+      left: 20%;
+      bottom: -10px;
+    
+      width: 60%;
+      height: 1px;
+    
+      background: rgb(45,212,191);
+      filter: blur(4px);
     }
 
   
@@ -580,6 +654,43 @@
     .dark .nav-gradient{
       color: #00BBA7;
     }
+    .nav-p{
+      position: relative;
+    }
+    .nav-p.active {
+      color: #00BBA7;
+      text-shadow: none; 
+    }
+    
+    .nav-p.active::after {
+      content: "";
+      position: absolute;
+      left: -25%;
+      bottom: -10px;
+    
+      width: 150%;
+      height: 1px;
+    
+      background: linear-gradient(
+        90deg,
+        transparent,
+        rgb(45,212,191),
+        transparent
+      );
+    }
+    
+    .nav-p.active::before {
+      content: "";
+      position: absolute;
+      left: 20%;
+      bottom: -10px;
+    
+      width: 60%;
+      height: 1px;
+    
+      background: rgb(45,212,191);
+      filter: blur(4px);
+    }
 
   
 }
@@ -608,7 +719,7 @@
   }
   .nav-p.active {
     color: #00BBA7;
-    text-shadow: none; /* убираем свечение текста */
+    text-shadow: none; 
   }
   
   .nav-p.active::after {
