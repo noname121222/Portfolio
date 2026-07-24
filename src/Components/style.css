@@ -842,6 +842,7 @@
     cursor: pointer;
     width: 100%;
     max-width: 360px;
+    height: 300px;
 
   }
   .projects-item{
@@ -1073,6 +1074,7 @@
     cursor: pointer;
     width: 100%;
     max-width: 360px;
+    height: 300px;
 
   }
   .projects-item{

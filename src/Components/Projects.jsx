@@ -29,7 +29,7 @@ const Projects = () => {
                   <p className="projects-p">
                     Ingliz tilini o‘rganish va Cambridge imtihonlariga
                     tayyorgarlik ko‘rishni istaganlar uchun yaratilgan zamonaviy
-                    o‘quv markazi veb-sayti
+                    o‘quv markazi veb-sayti.
                   </p>
                   <div className="projects-item2">
                     <IoIosLink className="projects-p2" />
@@ -43,11 +43,10 @@ const Projects = () => {
                 <img className="projects-logo3" src={Logo3} alt="" />
                 <img className="projects-logo4" src={Logo4} alt="" />
                 <div className="projects-item">
-                  <h2 className="projects-text">O‘quv markazi</h2>
+                  <h2 className="projects-text">Biznes landing sahifasi</h2>
                   <p className="projects-p">
-                    Ingliz tilini o‘rganish va Cambridge imtihonlariga
-                    tayyorgarlik ko‘rishni istaganlar uchun yaratilgan zamonaviy
-                    o‘quv markazi veb-sayti
+                    Boldo — zamonaviy va responsive landing page bo‘lib, React,
+                    JavaScript, HTML va CSS yordamida ishlab chiqilgan.
                   </p>
                   <div className="projects-item2">
                     <IoIosLink className="projects-p2" />
